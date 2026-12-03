@@ -1,0 +1,23 @@
+galactic_strength_bonus = {
+	base = @ideology_strength_per_galactic_strength_share
+	# vanilla mult 0.6 tiny to 1.4 huge
+	# ie 0.4 + count_system / 1000
+	base = 0
+	complex_trigger_modifier = {
+		trigger = count_system
+		parameters = { limit = { always = yes } }
+		mode = add
+	}
+	divide = 100
+	round = yes
+	divide = 10
+	modifier = {
+		mult = @ideology_strength_per_galactic_strength_share_gestalt
+		is_gestalt = yes
+	}
+	modifier = {
+		mult = @ideology_strength_per_galactic_strength_share
+		is_gestalt = no
+	}
+	mult = from.value:galactic_strength_percentage
+}

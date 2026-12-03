@@ -21,40 +21,43 @@ This mod does [b]nothing[/b] on it's own. You use it alongside a separate map mo
   [*] Subscribe to and activate this mod
   [*] Paint, generate a map, and download the txt file in [url=https://oatmealproblem.github.io/paint-a-galaxy]the web app[/url]
   [*] [url=https://steamcommunity.com/workshop/filedetails/discussion/3532904115/755053102163407797/]Add your map to this mod[/url] (easier) or [url=https://steamcommunity.com/workshop/filedetails/discussion/3532904115/529855118245590523/]create your own mod[/url] (better for sharing)
-  [*] Start a new game, select "Elliptical" as the galaxy shape and "Painted Galaxy" as the [b]size[/b]
+  [*] Start a new game, select "Elliptical" as the galaxy shape and your map as the [b]size[/b] (it will be listed after "Huge" / before "Tiny")
 [/olist]
 
 [h1]Known Bugs (will fix)[/h1]
 [list]
-  [*] Only 1 nomadic AI empire spawns
   [*] Minor issues where vanilla checks for named galaxy sizes
 [/list]
 
 [h1]Caveats (minor issues, won't fix / not fixable)[/h1]
 [list]
   [*] 1700+ star galaxies require a mod that adds more star names (such as [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2907769573]Just Star Names[/url])
-  [*] Sol doesn't get Sol-specific neighbors, eg Alpha Centauri, Barnard's Star
-  [list]
-    [*] You can use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3634498401]Local Cluster[/url] for a home system that contains Sol and neighbors
-  [/list]
   [*] The "Advanced Neighbors" setting has no effect; advanced AI can neighbor the player
   [*] All precursors are "on" regardless of settings (but [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3039370479]Precursor Selection[/url] does work)
   [*] Nomads with random home systems do not start in a designed-for-nomads system
-  [*] Some things additional solar systems, so you'll see some in-game that were not in-app (guaranteed worlds, marauders, fallen empires, some events).
+  [*] Some things spawn additional solar systems, so you'll see some in-game that were not in-app (marauders, fallen empires, some events).
 [/list]
 
 [h1]Compatibility[/h1]
 [list]
-  [*] For Stellaris 4.4
+  [*] For Stellaris 4.6
   [*] Should be compatible with most mods
   [*] Modded starting systems must set the "empire_home_system" flag, or they will not work
   [*] Modded origins that change planet classes sometimes have minor issues; please report
   [*] If you are using a modded galaxy shapes, you must select a vanilla shape (eg elliptical).
   [*] Modded precursors are not directly supported, but will work if you use [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3039370479]Precursor Selection[/url]
-  [*] Overwrites common/fallen_empires. This is very rare. Built-in compat with:
+  [*] Conflicts with overwrites of common/fallen_empires (very rare). Built-in compat with:
   [list]
     [*] Ancient Cache of Technologies
+    [*] Ethics & Civics: Alternative FunEFork
     [*] Ethics & Civics: Bug Branch
+    [*] Ethics & Civics: Classic
+  [/list]
+  [*] Conflicts with overwrites of UNE preset empire (very rare). Built-in compat with:
+  [list]
+    [*] Ethics & Civics: Alternative FunEFork
+    [*] Ethics & Civics: Bug Branch
+    [*] Ethics & Civics: Classic
   [/list]
   [*] Modded event chains that use "neighbor_system" will not work. This is very rare.
   [*] Don't paint stars in the core if playing with Gigastructural Engineering
@@ -72,10 +75,10 @@ This mod does [b]nothing[/b] on it's own. You use it alongside a separate map mo
 [/list]
 [h2]Mods[/h2]
 [list]
+  [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3814301676]Designable Parents[/url] - design Lost Colony parents and multiple empires of the same species
   [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3476554363]Intuitive Habitables Slider[/url] - makes the Habitable Worlds slider behave like you'd expect
   [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2907769573]Just Star Names[/url] - needed if you create a map more than 1,700 stars
   [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3039370479]Precursor Selection[/url] - enables modded precursors in painted maps
-  [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3634498401]Local Cluster[/url] - workaround for no Sol-specific neighbors (all in a single system)
   [*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1584352341]MicroMod - Galaxy is Flat[/url] - all solar sysems are in the same flat plane, like in-app
 [/list]
 
@@ -88,4 +91,4 @@ This mod does [b]nothing[/b] on it's own. You use it alongside a separate map mo
 Feel free to share and upload the galaxies you create, and feel free to manually edit them further to your liking. You should mark this mod as required, otherwise your subscribers will experience various issues such as incorrect homeworlds, no marauders, no fallen empires, etc. Credit and linking is appreciated.
 
 [url=https://discord.gg/bHVez2C][img]https://i.imgur.com/4Und3QN.png[/img][/url]
-Come chat in #oatmeal-mods
+Come chat in [url=https://discord.gg/bHVez2C]the Stellaris Modding Den[/url] #oatmeal-mods or [url=https://discord.gg/zEnsU7hPMX]my own Discord server[/url]

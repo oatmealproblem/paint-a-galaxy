@@ -1,7 +1,7 @@
-version="1.8.2"
+version="1.8.3"
 tags={
 	"Galaxy Generation"
 }
 name="Paint a Galaxy"
-supported_version="v4.5.*"
+supported_version="v4.6.*"
 remote_file_id="3532904115"

@@ -98,7 +98,7 @@ event = {
 						has_star_flag = marauder_system
 					}
 					AND = {
-						has_megacorp = no
+						has_megacorp_dlc = no
 						OR = {
 							has_star_flag = caravaneer_home
 							has_star_flag = ruined_matter_decompressor_system
